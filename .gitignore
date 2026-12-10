@@ -1,0 +1,8 @@
+/build/
+/signing/
+*.apk
+*.jks
+*.keystore
+*.p12
+*.log
+local.properties

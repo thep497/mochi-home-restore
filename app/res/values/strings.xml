@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_summary">กู้หน้า Home + Split-Screen ของกล่อง ApplePie UFO</string>
+    <string name="a11y_description">Mochi Home Restore ใช้สิทธิ์นี้เพื่ออ่านหน้าจอของ Launcher3 และจำลองการแตะ/ปัด เพื่อสร้างทางลัด Split-Screen เติมแถบล่าง และตั้งการ์ดหน้า Home กลับเหมือนเดิม · ทำงานเฉพาะตอนผู้ใช้กดปุ่ม Restore ในแอปเท่านั้น ไม่เก็บหรือส่งข้อมูลหน้าจอออกนอกเครื่อง</string>
+</resources>

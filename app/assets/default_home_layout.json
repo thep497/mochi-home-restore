@@ -1,0 +1,50 @@
+{
+  "version": 2,
+  "meta": { "name": "Default (ฝังในแอป)", "created": "2026-12-09 00:00:00", "source": "default" },
+  "deviceProfile": "IM6_1920x720_A16",
+  "romBuild": "SM6125.Android16.EAU.2026-12-01-20-44",
+  "launcherPackage": "com.android.launcher3",
+  "launcherVersionCode": 36,
+  "launcherVersionName": "2026-10-28-1.0.0",
+  "baseScreen": { "width": 1920, "height": 720 },
+  "homeLayout": 2,
+  "note": "แอปเก็บเป็นชื่อ component แล้วแปลงเป็นชื่อที่แสดงด้วย PackageManager ตอนรัน · ใส่ pickerLabel เพื่อบังคับชื่อที่ใช้ค้นในหน้าเลือกแอป · ratio ใช้ได้ 0.3 0.4 0.5 0.6 0.7 · homeLayout = Layout ที่เลือก (1/2/3) · homeCards = การ์ด Layout 2 · homeCardsLayout3 = การ์ด Layout 3 (Layout 1 แก้ไม่ได้)",
+  "splitShortcuts": [
+    { "label": "Maps|LINE",     "left": "com.google.android.apps.maps/com.google.android.maps.MapsActivity", "right": "jp.naver.line.android/.activity.SplashActivity", "ratio": 0.5, "placement": "dock1" },
+    { "label": "Maps|Spotify",  "left": "com.google.android.apps.maps/com.google.android.maps.MapsActivity", "right": "com.spotify.music/.MainActivity", "ratio": 0.5, "placement": "dock2" },
+    { "label": "Maps|Netflix",  "left": "com.google.android.apps.maps/com.google.android.maps.MapsActivity", "right": "com.netflix.mediaclient/.ui.launch.UIWebViewActivity", "ratio": 0.3, "placement": "dock3" },
+    { "label": "Maps|YouTube",  "left": "com.google.android.apps.maps/com.google.android.maps.MapsActivity", "right": "com.google.android.youtube/.app.honeycomb.Shell$HomeActivity", "ratio": 0.3, "placement": "dock4" },
+    { "label": "Maps|YT Music", "left": "com.google.android.apps.maps/com.google.android.maps.MapsActivity", "right": "com.google.android.apps.youtube.music/.activities.MusicActivity", "ratio": 0.3, "placement": "dock5" },
+    { "label": "Maps|VLC",      "left": "com.google.android.apps.maps/com.google.android.maps.MapsActivity", "right": "org.videolan.vlc/.StartActivity", "ratio": 0.5, "placement": "dock6" },
+    { "label": "Maps|Televizo", "left": "com.google.android.apps.maps/com.google.android.maps.MapsActivity", "right": "com.ottplay.ottplay/.StartActivity", "ratio": 0.3, "placement": "dock7" },
+    { "label": "Maps|AIS PLAY", "left": "com.google.android.apps.maps/com.google.android.maps.MapsActivity", "right": "com.ais.mimo.AISPlay/com.ais.aisplay_launcher_flutter.MainActivity", "ratio": 0.3, "placement": "card3", "createShortcut": false, "note": "คู่นี้อยู่ในการ์ดกลาง (ตั้งใน homeCards card3Left/card3Right) ไม่ได้ปักเป็นไอคอน · ตั้ง createShortcut เป็น true ถ้าอยากได้ไอคอนด้วย" }
+  ],
+  "bottomDock": [
+    { "slot": 1,  "split": "Maps|LINE" },
+    { "slot": 2,  "split": "Maps|Spotify" },
+    { "slot": 3,  "split": "Maps|Netflix" },
+    { "slot": 4,  "split": "Maps|YouTube" },
+    { "slot": 5,  "split": "Maps|YT Music" },
+    { "slot": 6,  "split": "Maps|VLC" },
+    { "slot": 7,  "split": "Maps|Televizo" },
+    { "slot": 8,  "app": "com.ottplay.ottplay/.StartActivity" },
+    { "slot": 9,  "app": "com.android.settings/.Settings" },
+    { "slot": 10, "app": "com.ilyabogdanovich.geotracker/.GeoTrackerActivity" },
+    { "slot": 11, "app": "com.vialsoft.radarbot_free/com.vialsoft.radarbot.Splash" },
+    { "slot": 12, "app": "com.applepie.returncar/.MainActivity", "pickerLabel": "ReturnCar" }
+  ],
+  "homeCards": [
+    { "id": "card1",      "target": "recommend1",              "gesture": "longpress", "fallbackXY": [200, 300],  "app": "com.spotify.music/.MainActivity", "pickerLabels": ["Spotify"] },
+    { "id": "card4",      "target": "recommend4",              "gesture": "longpress", "fallbackXY": [1340, 300], "app": "com.google.android.apps.maps/com.google.android.maps.MapsActivity", "pickerLabels": ["Google Maps", "Maps"] },
+    { "id": "card2Top",   "target": "recommend2/v_first_image", "gesture": "longpress", "fallbackXY": [580, 210],  "app": "com.google.android.youtube/.app.honeycomb.Shell$HomeActivity", "pickerLabels": ["YouTube"] },
+    { "id": "card2Bottom", "target": "recommend2/v_second_image", "gesture": "longpress", "fallbackXY": [580, 443], "pickerLabels": ["Netflix"] },
+    { "id": "card3Top",   "target": "recommend3/v_first_image", "gesture": "longpress", "fallbackXY": [960, 210],  "app": "com.google.android.apps.youtube.music/.activities.MusicActivity", "pickerLabels": ["YT Music", "YouTube Music", "Music"] },
+    { "id": "card3Left",  "target": "recommend3/app3",          "gesture": "tap",       "fallbackXY": [888, 390],  "app": "com.google.android.apps.maps/com.google.android.maps.MapsActivity" },
+    { "id": "card3Right", "target": "recommend3/app4",          "gesture": "tap",       "fallbackXY": [1032, 390], "app": "com.ais.mimo.AISPlay/com.ais.aisplay_launcher_flutter.MainActivity" }
+  ],
+  "homeCardsLayout3": [
+    { "id": "card5Top",    "target": "recommend5/v_first_image",  "gesture": "longpress", "fallbackXY": [954, 212],  "pickerLabels": ["Spotify"] },
+    { "id": "card5Bottom", "target": "recommend5/v_second_image", "gesture": "longpress", "fallbackXY": [954, 443],  "pickerLabels": ["Hulu"] },
+    { "id": "card6",       "target": "recommend6",                "gesture": "longpress", "fallbackXY": [1335, 327], "pickerLabels": ["Google Maps", "Maps"] }
+  ]
+}
